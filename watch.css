@@ -1,0 +1,195 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+
+    /* space for fixed navbar */
+    padding-top: 80px;
+}
+
+/* VIDEO BACKGROUND */
+.bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: -1;
+}
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:95%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+    height: 70px;
+
+    background: url("images/green-page.png") no-repeat center center / cover;
+    backdrop-filter: blur(8px);
+
+    z-index: 1000;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: 2px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+
+
+.navbar a {
+    color: white;
+    margin-left: 18px;
+    text-decoration: none;
+    font-size: 16px;
+    position: relative;
+}
+
+
+.navbar a:hover {
+    color: #cfcfcf;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #ccc;
+}
+
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: #8f9779;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a5ad90;
+}
+
+
+.hero-image img {
+    width: 380px;
+}
+
+
+.collection {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.collection h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.watch-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+.watch-card {
+    background: rgba(0, 0, 0, 0.55);
+    padding: 20px;
+    border-radius: 10px;
+    width: 220px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.watch-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.watch-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.watch-card h3 {
+    margin: 15px 0 5px;
+}
+
+.watch-card p {
+    color: gold;
+    font-weight: bold;
+}
+
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    gap: 40px;
+}
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-image img {
+    width: 350px;
+    border-radius: 10px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    margin-top: 40px;
+    color: #aaa;
+}

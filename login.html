@@ -1,0 +1,38 @@
+<html>
+<head>
+    
+    <title>Login - Arnox</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body class="login-body">
+
+    <div class="info">
+        <h2>WELCOME TO<br> ARNOX </h2>
+    </div>
+
+    <div class="login-container">
+        <h2>Login to ARNOX</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <p id="error"></p>
+    </div>
+
+    <script>
+        function login() {
+            let user = document.getElementById("username").value;
+            let pass = document.getElementById("password").value;
+
+            if(user === "admin" && pass === "1234") {
+                window.location.href = "watch.html"; // redirect
+            } else {
+                document.getElementById("error").innerText = "Invalid Username or Password";
+            }
+        }
+    </script>
+
+</body>
+</html>
